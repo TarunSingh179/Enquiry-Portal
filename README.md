@@ -1,38 +1,28 @@
-# College Enquiry Portal 🏛️
+# Admission Enquiry Portal - RITE India 🎓
 
-A streamlined PHP-based portal to manage student admission queries, contact requests, and general enquiries for the college. Designed to be lightweight and fast.
+A modern, highly interactive, frontend-only admission enquiry portal designed for Radhakrishna Institute of Technology and Engineering (RITE). It provides a visually stunning user experience and captures admission leads by seamlessly redirecting students directly to a designated WhatsApp numbers with pre-filled enquiry data.
 
 ## 🚀 Features
-- **Enquiry Submission Form:** Clean and responsive form for students to submit their queries.
-- **Server-Side Validation:** Ensures that all submitted data is accurate and secure.
-- **Database Integration:** Stores all incoming enquiries securely using a MySQL database setup.
-- **Administrative Access:** Simple dashboard layout concept to easily review incoming requests.
+- **Frontend-Only Architecture:** Eliminates the need for a backend database or server processing. All routing is handled strictly on the client.
+- **WhatsApp Integration:** The core functionality (`submitBtn`) captures form inputs (Name, Phone, Course, Message) and redirects the user to the institute's WhatsApp chat (`wa.me`) using encoded message formatting.
+- **Advanced UI Animations:**
+  - Dynamic **Particle System** background (`particles`).
+  - **Animated Stat Counters** that count up natively on scroll intersection.
+  - **Parallax Geometric Shapes** responding to mouse movements on desktop.
+  - Staggered CSS fade-in animations for form fields and ripple effects on inputs.
+- **Responsive Design:** Includes specialized logic scaling particle counts and adjusting flex layouts dynamically between mobile (<600px) and desktop (>900px).
+- **Custom Modals:** Features a sleek success modal intercepting the click before opening the WhatsApp new tab.
 
 ## 💻 Tech Stack
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript
-- **Backend:** PHP, MySQL Database
+- **Frontend Core:** HTML5, Modern CSS3 with Variables
+- **Interactivity:** Vanilla JavaScript (`script.js`) 
+- **Icons & Typography:** Font Awesome 6.x, Google Fonts (Inter)
 
-## 🛠️ Installation & Setup
+## 📁 Source Configuration
+- `index.php`: The main entry file acting as a static HTML page containing the form and layout structure. (Note: Originally PHP, but currently contains pure HTML).
+- `style.css`: Contains keyframe animations, responsive media queries, and root CSS variables for brand coloring.
+- `script.js`: Houses the logic for Intersection Observers, DOM manipulation, Parallax mathematics, and WhatsApp string formatting.
+- `process.php`: Deprecated file previously used for backend submissions.
 
-### Prerequisites
-- PHP 7.x or higher
-- XAMPP / WAMP / LAMP stack (or any Apache/Nginx local server with MySQL)
-
-### Setup Steps
-1. Place the `Enquiry_Portal` folder inside your web server's root directory (e.g., `htdocs` for XAMPP).
-2. Start the Apache and MySQL services through your control panel.
-3. Import the database schema (if provided) into your MySQL instance to create the necessary tables.
-4. Update the `db_connect.php` file with your local database credentials:
-   ```php
-   $servername = "localhost";
-   $username = "root";
-   $password = "";
-   $dbname = "your_database_name";
-   ```
-5. Open your web browser and navigate to the project directory:
-   ```text
-   http://localhost/Enquiry_Portal/index.php
-   ```
-
-## 📝 Usage
-Simply navigate to the homepage, fill out the enquiry form with genuine details, and submit. The script handles validation on the frontend and data insertion on the backend seamlessly.
+## 🛠️ Usage
+Since there is no server-side dependency, you can simply open `index.php` (or rename it to `index.html`) in any modern web browser to view and use the application locally.
